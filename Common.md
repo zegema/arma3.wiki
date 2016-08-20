@@ -1,8 +1,8 @@
-## Common
+### Common
 
-### DOK_fnc_playSound
+***DOK_fnc_playSound***
 
-Description : create a sound on an object that you can shut down with DOK_fnc_stopSound
+Description : create a sound on an object that you can shutdown with DOK_fnc_stopSound
 
 Args :
 * Object
@@ -18,7 +18,7 @@ Exemple :
 
 `_sound = [player,"scuba_breath",2] call DOK_fnc_playSound;`
 
-### DOK_fnc_stopSound
+***DOK_fnc_stopSound***
 
 Shutdown a sound created by DOK_fnc_playSound
 

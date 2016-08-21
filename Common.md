@@ -8,6 +8,7 @@ Args :
 * Object
 * Sound name
 * Timeout (optional)
+* Loop time (optional)
 
 Return :
 * Sound variable
@@ -17,6 +18,8 @@ Exemple :
 `_sound = [player,"scuba_breath"] call DOK_fnc_playSound;`
 
 `_sound = [player,"scuba_breath",2] call DOK_fnc_playSound;`
+
+`_sound = [player,"scuba_breath",0,2] call DOK_fnc_playSound;`
 
 ***DOK_fnc_stopSound***
 
